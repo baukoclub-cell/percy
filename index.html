@@ -104,7 +104,7 @@
     <button class="btn loc" id="locBtn">📍 Изпрати къде се намираме</button>
     <p class="status" id="status"></p>
 
-    <a class="btn ghost" id="vcard" download="Percy-Ivan.vcf">👤 Запази контакта</a>
+    <a class="btn ghost" href="ivan.vcf">👤 Запази контакта</a>
   </section>
 
   <h2>Малко за мен</h2>
@@ -128,11 +128,6 @@
 <script>
   const PHONE = "+359885759010";
   const status = document.getElementById("status");
-
-  // vCard
-  const vcf = ["BEGIN:VCARD","VERSION:3.0","N:Караславов;Иван;;;","FN:Иван Караславов (Пърси 🐾)",
-               "TEL;TYPE=CELL:"+PHONE,"NOTE:Собственик на Пърси","END:VCARD"].join("\r\n");
-  document.getElementById("vcard").href = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcf);
 
   // Location → SMS with Google Maps link
   function sendSms(text){
